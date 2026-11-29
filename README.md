@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 648 · **Open PRs**: 27 · **Closed issues**: 559 · **Open issues**: 284 · **Commits**: 2577
+- **Releases**: 39 · **Merged PRs**: 649 · **Open PRs**: 27 · **Closed issues**: 559 · **Open issues**: 284 · **Commits**: 2577
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 0 | 0 | 3 | 0 |
-| last60d | 2026-09-29 | 0 | 9 | 2 | 1 | 3 | 3 |
-| 90d | 2026-08-30 | 0 | 11 | 3 | 1 | 13 | 6 |
-| last180d | 2026-06-01 | 0 | 68 | 10 | 17 | 43 | 12 |
-| 360d | 2025-12-03 | 1 | 85 | 15 | 20 | 54 | 26 |
-| last720d | 2024-12-08 | 2 | 110 | 20 | 35 | 68 | 136 |
+| 30d | 2026-10-30 | 0 | 1 | 0 | 0 | 3 | 0 |
+| last60d | 2026-09-30 | 0 | 9 | 2 | 1 | 3 | 3 |
+| 90d | 2026-08-31 | 0 | 12 | 3 | 1 | 13 | 6 |
+| last180d | 2026-06-02 | 0 | 69 | 10 | 17 | 43 | 12 |
+| 360d | 2025-12-04 | 1 | 86 | 15 | 20 | 54 | 26 |
+| last720d | 2024-12-09 | 2 | 110 | 20 | 35 | 68 | 136 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for docToolchain lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:47:10Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:49:40Z._
