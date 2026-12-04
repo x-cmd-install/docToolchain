@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 1 | 0 | 0 | 3 | 0 |
-| last60d | 2026-10-03 | 0 | 9 | 2 | 1 | 3 | 2 |
-| 90d | 2026-09-03 | 0 | 12 | 3 | 1 | 13 | 6 |
-| last180d | 2026-06-05 | 0 | 68 | 10 | 17 | 43 | 10 |
-| 360d | 2025-12-07 | 1 | 86 | 15 | 20 | 54 | 26 |
-| last720d | 2024-12-12 | 2 | 109 | 20 | 33 | 68 | 125 |
+| 30d | 2026-11-04 | 0 | 1 | 0 | 0 | 3 | 0 |
+| last60d | 2026-10-05 | 0 | 9 | 2 | 1 | 3 | 2 |
+| 90d | 2026-09-05 | 0 | 12 | 3 | 1 | 13 | 6 |
+| last180d | 2026-06-07 | 0 | 68 | 10 | 17 | 43 | 10 |
+| 360d | 2025-12-09 | 1 | 86 | 15 | 20 | 54 | 26 |
+| last720d | 2024-12-14 | 2 | 109 | 20 | 33 | 68 | 124 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for docToolchain lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T23:30:07Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:13:39Z._
