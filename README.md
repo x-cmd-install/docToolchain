@@ -26,7 +26,7 @@ Total: **34,043** lines of code across **246** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.2 / 10**
+Overall score: **5.1 / 10**
 
 Lowest-scoring checks:
 
@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 878 · **Forks**: 242 · **Open issues**: 843 · **Contributors**: 119
+- **Stars**: 879 · **Forks**: 242 · **Open issues**: 843 · **Contributors**: 119
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 1 | 0 | 0 | 3 | 0 |
-| last60d | 2026-10-07 | 0 | 8 | 2 | 1 | 3 | 2 |
-| 90d | 2026-09-07 | 0 | 12 | 3 | 1 | 13 | 6 |
-| last180d | 2026-06-09 | 0 | 68 | 10 | 17 | 43 | 10 |
-| 360d | 2025-12-11 | 1 | 85 | 15 | 19 | 54 | 26 |
-| last720d | 2024-12-16 | 2 | 109 | 20 | 33 | 68 | 124 |
+| 30d | 2026-11-08 | 0 | 1 | 0 | 0 | 3 | 0 |
+| last60d | 2026-10-09 | 0 | 8 | 2 | 1 | 3 | 2 |
+| 90d | 2026-09-09 | 0 | 12 | 3 | 1 | 12 | 6 |
+| last180d | 2026-06-11 | 0 | 68 | 10 | 17 | 43 | 10 |
+| 360d | 2025-12-13 | 1 | 85 | 15 | 19 | 54 | 21 |
+| last720d | 2024-12-18 | 2 | 109 | 20 | 33 | 68 | 124 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for docToolchain lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:57:39Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:08:02Z._
