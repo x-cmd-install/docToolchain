@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 879 · **Forks**: 242 · **Open issues**: 843 · **Contributors**: 119
+- **Stars**: 879 · **Forks**: 242 · **Open issues**: 850 · **Contributors**: 119
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 649 · **Open PRs**: 27 · **Closed issues**: 559 · **Open issues**: 284 · **Commits**: 2577
+- **Releases**: 39 · **Merged PRs**: 649 · **Open PRs**: 27 · **Closed issues**: 559 · **Open issues**: 291 · **Commits**: 2577
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 1 | 0 | 0 | 3 | 0 |
-| last60d | 2026-10-12 | 0 | 8 | 2 | 1 | 3 | 2 |
-| 90d | 2026-09-12 | 0 | 12 | 2 | 1 | 12 | 6 |
-| last180d | 2026-06-14 | 0 | 68 | 10 | 17 | 43 | 10 |
-| 360d | 2025-12-16 | 1 | 85 | 15 | 19 | 54 | 21 |
-| last720d | 2024-12-21 | 2 | 109 | 20 | 33 | 68 | 124 |
+| 30d | 2026-11-12 | 0 | 1 | 0 | 0 | 10 | 0 |
+| last60d | 2026-10-13 | 0 | 8 | 1 | 1 | 10 | 2 |
+| 90d | 2026-09-13 | 0 | 12 | 2 | 1 | 19 | 6 |
+| last180d | 2026-06-15 | 0 | 68 | 10 | 17 | 50 | 10 |
+| 360d | 2025-12-17 | 1 | 85 | 15 | 19 | 61 | 21 |
+| last720d | 2024-12-22 | 2 | 109 | 20 | 33 | 75 | 124 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for docToolchain lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:50:31Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:55:11Z._
